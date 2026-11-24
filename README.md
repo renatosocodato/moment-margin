@@ -1,4 +1,4 @@
-# FCAA relaxation reproducibility
+# Moment Margin · Models from Moments
 
 Software and verification materials for *Exact sampling thresholds and separation margins in peak-normalized fractional relaxation*, by Renato Socodato.
 
