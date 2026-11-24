@@ -1,0 +1,89 @@
+name = "fcaa-alternating-corner"
+version = "1.0.0"
+defaultTargets = ["AlternatingCorner", "StatementAudit", "RivalExclusion", "FirstContact", "BoundaryRealization", "CaputoRational", "HausdorffDual", "IntervalCertificates", "IntervalFactors", "IntervalExternalFactors", "IntervalQuadratics", "MarkovLukacs", "HausdorffCriterion", "AtomicAggregation", "SharpBoundary", "MachineCheckedBoundary", "BoundaryUniqueness", "TargetPositivity", "UniformSharp", "CaputoExpBound", "CaputoErfBound", "CaputoPiBound", "CaputoErfIdentity", "CaputoMomentAssembly", "CaputoBracket", "CaputoUniformLink", "CaputoVerified"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "81a5d257c8e410db227a6665ed08f64fea08e997"
+
+[[lean_lib]]
+name = "AlternatingCorner"
+
+[[lean_lib]]
+name = "StatementAudit"
+
+[[lean_lib]]
+name = "RivalExclusion"
+
+[[lean_lib]]
+name = "FirstContact"
+
+[[lean_lib]]
+name = "BoundaryRealization"
+
+[[lean_lib]]
+name = "CaputoRational"
+
+[[lean_lib]]
+name = "HausdorffDual"
+
+[[lean_lib]]
+name = "IntervalCertificates"
+
+[[lean_lib]]
+name = "IntervalFactors"
+
+[[lean_lib]]
+name = "IntervalExternalFactors"
+
+[[lean_lib]]
+name = "IntervalQuadratics"
+
+[[lean_lib]]
+name = "MarkovLukacs"
+
+[[lean_lib]]
+name = "HausdorffCriterion"
+
+[[lean_lib]]
+name = "AtomicAggregation"
+
+[[lean_lib]]
+name = "SharpBoundary"
+
+[[lean_lib]]
+name = "MachineCheckedBoundary"
+
+[[lean_lib]]
+name = "BoundaryUniqueness"
+
+[[lean_lib]]
+name = "TargetPositivity"
+
+[[lean_lib]]
+name = "UniformSharp"
+
+[[lean_lib]]
+name = "CaputoExpBound"
+
+[[lean_lib]]
+name = "CaputoErfBound"
+
+[[lean_lib]]
+name = "CaputoPiBound"
+
+[[lean_lib]]
+name = "CaputoErfIdentity"
+
+[[lean_lib]]
+name = "CaputoMomentAssembly"
+
+[[lean_lib]]
+name = "CaputoBracket"
+
+[[lean_lib]]
+name = "CaputoUniformLink"
+
+[[lean_lib]]
+name = "CaputoVerified"

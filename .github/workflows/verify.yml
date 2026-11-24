@@ -1,0 +1,39 @@
+name: Supplement verification
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Export and extract both archives
+        run: |
+          bash package.sh "$GITHUB_SHA"
+          (cd dist && shasum -a 256 -c SHA256SUMS)
+          unzip -q dist/ESM_1.zip -d dist/check
+          unzip -q dist/ESM_2.zip -d dist/check
+      - name: Reproduce the Python certificate
+        working-directory: dist/check/python
+        run: python3 short_note_20261123/fcaa/revisao_24_25/verificar_exemplo.py
+      - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
+        with:
+          lake-package-directory: dist/check/lean
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "false"
+      - name: Build and replay the Lean proofs
+        working-directory: dist/check/lean
+        env:
+          LEAN_NUM_THREADS: "1"
+        run: |
+          awk '/^import Mathlib\./ {print $2}' ./*.lean | sort -u | xargs lake exe cache get
+          bash verify.sh

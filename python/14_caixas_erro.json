@@ -1,0 +1,158 @@
+{
+  "scope": "fixed alpha=1/2, unit step, known onset and baseline; exact rational intervals",
+  "one_sided_error": "epsilon < delta/2 is sufficient for two error boxes to be disjoint",
+  "cases": {
+    "known": {
+      "tested": [
+        {
+          "radius": "1/100",
+          "determinant_lower_floor": "-0.025118187684363035",
+          "positive_certified": false
+        },
+        {
+          "radius": "1/200",
+          "determinant_lower_floor": "-0.011948112629770908",
+          "positive_certified": false
+        },
+        {
+          "radius": "1/500",
+          "determinant_lower_floor": "-0.004048105609328190",
+          "positive_certified": false
+        },
+        {
+          "radius": "1/1000",
+          "determinant_lower_floor": "-0.001414965604566044",
+          "positive_certified": false
+        },
+        {
+          "radius": "1/2000",
+          "determinant_lower_floor": "-0.000098418790069738",
+          "positive_certified": false
+        },
+        {
+          "radius": "1/5000",
+          "determinant_lower_floor": "0.000691503606504920",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/10000",
+          "determinant_lower_floor": "0.000954810267342618",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/20000",
+          "determinant_lower_floor": "0.001086463460382619",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/50000",
+          "determinant_lower_floor": "0.001165455333973389",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/100000",
+          "determinant_lower_floor": "0.001191785951608774",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/200000",
+          "determinant_lower_floor": "0.001204951259147178",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/500000",
+          "determinant_lower_floor": "0.001212850443262576",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/1000000",
+          "determinant_lower_floor": "0.001215483504566578",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/10000000",
+          "determinant_lower_floor": "0.001217853259711231",
+          "positive_certified": true
+        }
+      ],
+      "largest_certified_radius": "1/5000",
+      "epsilon_below": "1/10000"
+    },
+    "free": {
+      "tested": [
+        {
+          "radius": "1/100",
+          "determinant_lower_floor": "-0.002333359217399328",
+          "positive_certified": false
+        },
+        {
+          "radius": "1/200",
+          "determinant_lower_floor": "-0.001132745223597827",
+          "positive_certified": false
+        },
+        {
+          "radius": "1/500",
+          "determinant_lower_floor": "-0.000429082794760177",
+          "positive_certified": false
+        },
+        {
+          "radius": "1/1000",
+          "determinant_lower_floor": "-0.000195872979721502",
+          "positive_certified": false
+        },
+        {
+          "radius": "1/2000",
+          "determinant_lower_floor": "-0.000079385133684766",
+          "positive_certified": false
+        },
+        {
+          "radius": "1/5000",
+          "determinant_lower_floor": "-0.000009512605737157",
+          "positive_certified": false
+        },
+        {
+          "radius": "1/10000",
+          "determinant_lower_floor": "0.000013776313632974",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/20000",
+          "determinant_lower_floor": "0.000025420547703213",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/50000",
+          "determinant_lower_floor": "0.000032407033228612",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/100000",
+          "determinant_lower_floor": "0.000034735854024288",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/200000",
+          "determinant_lower_floor": "0.000035900263110978",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/500000",
+          "determinant_lower_floor": "0.000036598908160704",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/1000000",
+          "determinant_lower_floor": "0.000036831789778338",
+          "positive_certified": true
+        },
+        {
+          "radius": "1/10000000",
+          "determinant_lower_floor": "0.000037041383206497",
+          "positive_certified": true
+        }
+      ],
+      "largest_certified_radius": "1/10000",
+      "epsilon_below": "1/20000"
+    }
+  }
+}
